@@ -1,0 +1,26 @@
+/*
+ * Design tokens from variant A ("round, bright") of the C4 draft.
+ * line-strong is darker than in the draft so input borders reach 3:1 (WCAG 1.4.11).
+ */
+:root {
+  --color-bg: #f5f4fa;
+  --color-surface: #ffffff;
+  --color-surface-2: #f1eff9;
+  --color-ink: #1c1a2b;
+  --color-muted: #5b576f;
+  --color-line: #e5e2f0;
+  --color-line-strong: #847d9f;
+  --color-accent: #5b3ef2;
+  --color-accent-text: #4a2edc;
+  --color-accent-soft: #ece8ff;
+
+  --radius-card: 20px;
+  --radius-input: 14px;
+  --radius-pill: 999px;
+
+  --font-heading: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-body: 'Figtree Variable', system-ui, sans-serif;
+
+  --focus-ring-width: 3px;
+  --focus-ring-offset: 2px;
+}

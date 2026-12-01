@@ -31,8 +31,8 @@ model {
     description 'Compares Swiss municipalities by key figures such as electricity prices'
 
     web = container 'Web app' {
-      technology 'Next.js'
-      description 'Municipality list with search, canton filter and sorting. The only public part'
+      technology 'Angular'
+      description 'Municipality list with search, canton filter and sorting. Single-page app; its address is the only public one'
     }
 
     api = container 'API' {
@@ -63,7 +63,7 @@ model {
     technology 'HTTPS'
   }
   web -> api 'reads municipalities from' {
-    technology 'HTTP/JSON, internal network'
+    technology 'HTTP/JSON, same-origin proxy /api'
   }
   api -> db 'reads from' {
     technology 'SQL'

@@ -15,11 +15,10 @@ coverage/
 .env.*
 !.env.example
 
-# Next.js
-.next
-out
+# Vitest
 vitest.config.*.timestamp*
 .vitest
+__screenshots__/
 
 # Python (apps/importer)
 .venv/
@@ -27,3 +26,6 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .pytest_cache/
+
+# Angular build cache (apps/web)
+.angular/

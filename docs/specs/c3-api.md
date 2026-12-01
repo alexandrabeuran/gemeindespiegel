@@ -117,7 +117,8 @@ Docker Compose. The web app (C4) builds directly on this contract.
 - Detail endpoint per municipality with grid operators and price parts
   (later, when the web app needs it).
 - Authentication and rate limiting (C8 and later).
-- CORS: not needed, because the browser only talks to Next.js (ADR 0006).
+- CORS: not needed, because the browser reaches the API through a same-origin
+  proxy (ADR 0011).
 - Versioned releases and image tags per version (C10).
 - Security scans of the images (Trivy, C10).
 - Running the API in Kubernetes (C11).
