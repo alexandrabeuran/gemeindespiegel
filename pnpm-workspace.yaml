@@ -13,3 +13,5 @@ allowBuilds:
   cpu-features: false
   ssh2: false
   protobufjs: false
+  lmdb: false
+  msgpackr-extract: false
