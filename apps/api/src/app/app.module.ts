@@ -1,5 +1,6 @@
 import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { CantonsModule } from '../cantons/cantons.module';
 import { databaseOptions } from '../database/database-options';
 import { ElectricityModule } from '../electricity/electricity.module';
 import { MunicipalitiesModule } from '../municipalities/municipalities.module';
@@ -17,6 +18,7 @@ import { AppService } from './app.service';
       }),
     }),
     MunicipalitiesModule,
+    CantonsModule,
     ElectricityModule,
   ],
   controllers: [AppController],
