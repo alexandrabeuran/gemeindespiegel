@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: superseded by ADR 0011
 date: 2026-10-19
 ---
 
@@ -29,5 +29,5 @@ the internet and the API can stay private.
 
 ## More Information
 
-Exception: the Angular dashboard for data imports (planned later) may call the
-API directly, behind a login.
+Superseded by [ADR 0011](0011-same-origin-proxy-for-the-api.md): the web app
+moved from Next.js to Angular, which has no server of its own.
